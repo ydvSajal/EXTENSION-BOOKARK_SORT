@@ -1,0 +1,25 @@
+:root {
+  /* surface */
+  --bg: #0a0812;                 /* near-black violet, page background */
+  --bg-raised: #120e1d;          /* cards, panels */
+  --glass: rgba(255,255,255,.045);
+  --glass-strong: rgba(255,255,255,.07);
+  --border: rgba(255,255,255,.08);
+  --border-focus: #7c3aed;
+  /* text */
+  --text: #ece8f4;
+  --text-dim: #8b849c;
+  --text-faint: #5c5570;
+  /* brand */
+  --accent: #a855f7;             /* purple-500 — interactive highlights */
+  --accent-deep: #7c3aed;        /* purple-600 — primary buttons */
+  --accent-glow: rgba(124,58,237,.28);
+  --mem: #34d399;                /* memories = emerald */
+  --warn: #fbbf24; --danger: #f87171;
+  /* geometry */
+  --r-sm: 8px; --r-md: 11px; --r-lg: 16px;
+  --shadow-pop: 0 8px 32px rgba(0,0,0,.5);
+  /* type */
+  --font: ui-sans-serif, system-ui, "Segoe UI", sans-serif;
+  --fs-xs: 11px; --fs-sm: 12.5px; --fs-md: 14px; --fs-lg: 17px; --fs-xl: 22px;
+}
